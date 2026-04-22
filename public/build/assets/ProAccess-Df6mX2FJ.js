@@ -1,0 +1,1 @@
+import{p as s,c as o,a as t,k as r}from"./app-B_Ys__ye.js";const a={class:"p-8 text-center"},l=s({__name:"ProAccess",setup(c){return(n,e)=>(r(),o("div",a,[...e[0]||(e[0]=[t("h1",{class:"text-2xl font-bold text-gray-900 dark:text-white"},"Procurement Access Control",-1),t("p",{class:"text-gray-500 mt-2"},"This page is under construction.",-1)])]))}});export{l as default};
